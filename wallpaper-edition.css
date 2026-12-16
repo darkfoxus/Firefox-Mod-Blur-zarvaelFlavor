@@ -15,7 +15,7 @@
   }
 }
 
-/* Wallapaper edition. Change wallpaper.jpg to wallpaper.png if used different file extension */
+/* Wallapaper edition. Change wallpaper.jpg to wallpaper.jpg if used different file extension */
 @-moz-document url("about:home"),
 url("about:newtab") {
   body {
