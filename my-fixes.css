@@ -1,0 +1,16 @@
+/* URL suggestions: solid background, because the theme's is transparent */
+:root#main-window #urlbar[popover-open][open] .urlbar-background,
+:root#main-window #urlbar[popover-open][open] .urlbarView-background {
+  background-color: #212122 !important;
+}
+
+/* Password suggestions: force light text, because the mod forces a dark background */
+:root#main-window #PopupAutoComplete {
+  color-scheme: dark !important;
+  --panel-background-color: #212122 !important;
+  --panel-text-color: #fbfbfe !important;
+}
+
+:root#main-window #PopupAutoComplete * {
+  color: #fbfbfe !important;
+}
