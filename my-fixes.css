@@ -14,3 +14,6 @@
 :root#main-window #PopupAutoComplete * {
   color: #fbfbfe !important;
 }
+
+/* Allow small tabs */
+:root { --firefoxcss-tab-min-width: 40px !important; }
